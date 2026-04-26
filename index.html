@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estilo Streetwear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="initial-loader" class="initial-loader" aria-live="polite" aria-label="Cargando tienda">
+    <div class="loader-mark"></div>
+    <p>Cargando drop...</p>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand">GRVTY</a>
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#catalogo">Catalogo</a>
+      </nav>
+      <button id="open-cart-btn" class="cart-btn" type="button" aria-label="Abrir carrito">
+        Carrito <span id="cart-count" class="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="hero-kicker">Nueva coleccion 2026</p>
+          <h1>Streetwear juvenil con actitud urbana</h1>
+          <p>Prendas limpias, cortes modernos y esencia de calle. Encontrá tu proximo outfit en un solo lugar.</p>
+          <a href="#catalogo" class="btn-primary">Explorar catalogo</a>
+        </div>
+        <div class="hero-card reveal delay-1">
+          <p class="hero-label">Drop destacado</p>
+          <h2>Capsule Redline</h2>
+          <p>Edicion limitada con tonos neutros y acentos rojos.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured">
+      <div class="container">
+        <div class="section-head">
+          <h2>Destacados</h2>
+          <p>Seleccion curada para romper la rutina.</p>
+        </div>
+        <div id="featured-grid" class="products-grid"></div>
+      </div>
+    </section>
+
+    <section id="catalogo" class="catalog">
+      <div class="container">
+        <div class="section-head">
+          <h2>Catalogo</h2>
+          <p>Filtra por categoria, precio o buscá por nombre.</p>
+        </div>
+
+        <div class="filters" aria-label="Filtros de productos">
+          <div class="filter-group">
+            <label for="search-input">Buscar</label>
+            <input id="search-input" type="search" placeholder="Ej: Hoodie oversized" autocomplete="off" />
+          </div>
+
+          <div class="filter-group">
+            <label for="category-select">Categoria</label>
+            <select id="category-select">
+              <option value="all">Todas</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label for="price-range">Precio maximo: <span id="price-range-value">$0</span></label>
+            <input id="price-range" type="range" min="0" max="0" step="1000" value="0" />
+          </div>
+        </div>
+
+        <div id="products-grid" class="products-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <aside id="cart-sidebar" class="cart-sidebar" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Tu carrito</h3>
+      <button id="close-cart-btn" class="icon-btn" type="button" aria-label="Cerrar carrito">X</button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-footer">
+      <p>Total: <strong id="cart-total">$0</strong></p>
+      <button id="clear-cart-btn" class="btn-primary" type="button">Vaciar carrito</button>
+    </div>
+  </aside>
+  <div id="cart-overlay" class="overlay" hidden></div>
+
+  <div id="product-modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Detalle de producto">
+    <div class="modal-content">
+      <button id="close-modal-btn" class="icon-btn modal-close" type="button" aria-label="Cerrar detalle">X</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" aria-live="polite" aria-atomic="true"></div>
+
+  <template id="skeleton-template">
+    <article class="product-card skeleton">
+      <div class="skeleton-media"></div>
+      <div class="skeleton-line"></div>
+      <div class="skeleton-line short"></div>
+      <div class="skeleton-line"></div>
+    </article>
+  </template>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

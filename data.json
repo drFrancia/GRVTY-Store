@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "nombre": "Remera street classic",
+    "precio": 75000,
+    "categoria": "remeras",
+    "imagen": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80",
+    "descripcion": "Remera urbana estilo streetwear con corte recto y algodon pesado."
+  },
+  {
+    "id": 2,
+    "nombre": "Hoodie oversized blackout",
+    "precio": 128000,
+    "categoria": "hoodies",
+    "imagen": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=800&q=80",
+    "descripcion": "Buzo canguro oversized con interior frisado para dias frios."
+  },
+  {
+    "id": 3,
+    "nombre": "Cargo utility urban",
+    "precio": 142000,
+    "categoria": "pantalones",
+    "imagen": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?auto=format&fit=crop&w=800&q=80",
+    "descripcion": "Pantalon cargo con bolsillos funcionales y fit relajado."
+  },
+  {
+    "id": 4,
+    "nombre": "Gorra logo minimal",
+    "precio": 39000,
+    "categoria": "accesorios",
+    "imagen": "https://images.unsplash.com/photo-1521369909029-2afed882baee?auto=format&fit=crop&w=800&q=80",
+    "descripcion": "Gorra de seis paneles con bordado frontal de alto contraste."
+  },
+  {
+    "id": 5,
+    "nombre": "Bomber neoline",
+    "precio": 189000,
+    "categoria": "camperas",
+    "imagen": "https://images.unsplash.com/photo-1521223890158-f9f7c3d5d504?auto=format&fit=crop&w=800&q=80",
+    "descripcion": "Campera bomber ligera con detalles en puños y cierre metalico."
+  },
+  {
+    "id": 6,
+    "nombre": "Remera print city code",
+    "precio": 82000,
+    "categoria": "remeras",
+    "imagen": "https://images.unsplash.com/photo-1583743814966-8936f37f4bdc?auto=format&fit=crop&w=800&q=80",
+    "descripcion": "Remera con grafica frontal inspirada en mapas urbanos nocturnos."
+  },
+  {
+    "id": 7,
+    "nombre": "Jogger tapered line",
+    "precio": 97000,
+    "categoria": "pantalones",
+    "imagen": "https://images.unsplash.com/photo-1618354691321-e851c56960d1?auto=format&fit=crop&w=800&q=80",
+    "descripcion": "Jogger de gabardina elastizada con ajuste tobillero."
+  },
+  {
+    "id": 8,
+    "nombre": "Hoodie red patch",
+    "precio": 133000,
+    "categoria": "hoodies",
+    "imagen": "https://images.unsplash.com/photo-1565693413579-8f4544ee27cf?auto=format&fit=crop&w=800&q=80",
+    "descripcion": "Buzo con parche rojo en manga y capucha de doble capa."
+  },
+  {
+    "id": 9,
+    "nombre": "Riñonera crossbody flow",
+    "precio": 51000,
+    "categoria": "accesorios",
+    "imagen": "https://images.unsplash.com/photo-1598032895397-b9472444bf93?auto=format&fit=crop&w=800&q=80",
+    "descripcion": "Rinonera compacta para uso cruzado con cierre impermeable."
+  },
+  {
+    "id": 10,
+    "nombre": "Campera denim raw",
+    "precio": 168000,
+    "categoria": "camperas",
+    "imagen": "https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=800&q=80",
+    "descripcion": "Campera de denim negro lavado con estructura rigida premium."
+  }
+]
